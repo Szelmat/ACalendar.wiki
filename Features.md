@@ -12,6 +12,7 @@
 * notifications (email and/or desktop)
 
 ## Possible features
+* email confirmation for registration
 * daily/weekly/monthly views
 * popout button to reach main calendar view
 * list view
@@ -21,7 +22,7 @@
     * mark today's date with circle not with colors
 * different colors for events
 * event priority
-    * (pre)defined colors (user will be able to change the meaning of the colors)
+    * (pre)defined colors (user should be able to change the meaning of the colors)
 * "habits"
 
 ## Won't do
