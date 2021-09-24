@@ -1,6 +1,6 @@
 # ACalendar features
 
-## Main features
+## Will do (Main features)
 * registration, login with valid (existing) email address
 * logout
 * add/edit/delete events
@@ -11,7 +11,7 @@
     * mark today's date
 * notifications (email and/or desktop)
 
-## Possible features
+## Might do (Possible features)
 * email confirmation for registration
 * daily/weekly/monthly views
 * popout button to reach main calendar view
