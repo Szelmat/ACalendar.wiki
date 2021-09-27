@@ -1,0 +1,24 @@
+# Tasks for the upcoming weeks
+## Week 2
+* [x] Idea
+* [x] Team
+* [x] Technologies
+
+## Week 3
+* [x] Market Research
+* [x] Work Breakdown Structure Diagram
+* [x] Project plan
+* [x] Workspace in GitHub
+
+## Week 4
+* [ ] UX Design Plan (Persona)
+* [ ] System Diagram
+* [ ] Flowchart
+* [ ] Database Diagram
+* [ ] Architecture Plan
+* [ ] Test Plans
+* Scrum Artifacts:
+    * [ ] Product Backlog
+    * [ ] Sprint Backlog
+    * [ ] Increment (Sprint Goal)
+    * [x] Kanban Board
