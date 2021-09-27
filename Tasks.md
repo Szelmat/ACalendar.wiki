@@ -10,7 +10,7 @@
 * [x] Project plan
 * [x] Workspace in GitHub
 
-## Week 4
+## Week 7
 * [ ] UX Design Plan (Persona)
 * [ ] System Diagram
 * [ ] Flowchart
