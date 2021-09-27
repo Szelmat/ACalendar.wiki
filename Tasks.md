@@ -11,7 +11,8 @@
 * [x] Workspace in GitHub
 
 ## Week 7
-* [ ] UX Design Plan (Persona)
+* [ ] UX Design Plan
+* [ ] User Personas
 * [ ] System Diagram
 * [ ] Flowchart
 * [ ] Database Diagram
