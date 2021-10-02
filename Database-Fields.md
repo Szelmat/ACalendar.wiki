@@ -49,9 +49,12 @@ colorid - FK tinyint
 has_notifications - bool DEFAULT false
 
 ## Colors:
-colorid - PK AUTOINCREMENT tinyint
+id - PK AUTOINCREMENT tinyint
 
 color_name - NOT NULL varchar(100)
+
+
+
 
 
 Users -one to many-> Events
