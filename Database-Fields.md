@@ -60,7 +60,7 @@ Users -one to many-> Habits
 
 Events -one to many-> Notifications
 
-Notifications -one to one-> Notification Types
+Notification Types -one to many-> Notifications
 
 Colors -one to many-> Events
 
