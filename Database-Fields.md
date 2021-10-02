@@ -32,7 +32,7 @@
 
 ## Colors:
 * id - PK AUTOINCREMENT tinyint
-* color_name - NOT NULL varchar(100)
+* name - NOT NULL varchar(100)
 
 
 ## Relationships
