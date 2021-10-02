@@ -56,7 +56,7 @@ color_name - NOT NULL varchar(100)
 
 
 
-
+## Relationships
 Users -one to many-> Events
 
 Users -one to many-> Habits
