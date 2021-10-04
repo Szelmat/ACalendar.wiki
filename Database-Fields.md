@@ -39,7 +39,7 @@
 * Users -one-to-many-> Events
 * Users -one-to-many-> Habits
 * Events -one-to-many-> Notifications
-* Notification Types -one to many-> Notifications
+* Notification Types -one-to-many-> Notifications
 * Colors -one-to-many-> Events
 * Colors -one-to-many-> Habits
 
