@@ -42,3 +42,5 @@
 * Notification Types -one to many-> Notifications
 * Colors -one to many-> Events
 * Colors -one to many-> Habits
+
+![Database design diagram](https://raw.githubusercontent.com/Szelmat/ACalendar/main/docs/ACalendar_database_design.png)
