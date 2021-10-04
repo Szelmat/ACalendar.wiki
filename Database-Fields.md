@@ -16,7 +16,7 @@
 * id - PK AUTOINCREMENT int
 * event_id - FK
 * type_id - FK NOT NULL tinyint
-* deadline - NOT NULL datetime
+* trigger_time - NOT NULL datetime
 
 ## Notification Types:
 * id - PK tinyint
@@ -36,11 +36,11 @@
 
 
 ## Relationships
-* Users -one to many-> Events
-* Users -one to many-> Habits
-* Events -one to many-> Notifications
+* Users -one-to-many-> Events
+* Users -one-to-many-> Habits
+* Events -one-to-many-> Notifications
 * Notification Types -one to many-> Notifications
-* Colors -one to many-> Events
-* Colors -one to many-> Habits
+* Colors -one-to-many-> Events
+* Colors -one-to-many-> Habits
 
 ![Database design diagram](https://raw.githubusercontent.com/Szelmat/ACalendar/main/docs/ACalendar_database_design.png)
