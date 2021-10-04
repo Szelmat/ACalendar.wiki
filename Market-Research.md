@@ -26,6 +26,6 @@ This is the default calendar of all the Apple devices, it’s lightweight and fr
 | Apple Calendar             | Yes     | Doesn't support color-coding directly | iOS, macOS, Web                   | Included with macOS and iOS devices, or via iCloud with an Apple ID | Yes                           |
 | ACalendar                  | Yes     | Available                             | Web                               | Free                                                                | Yes                           |
 
-## What are we good at
+## What are we good at?
 We don’t sell the users’ data to companies. ACalendar is a simple application which has one main goal: to be a good calendar. All of the features will be completely free, unlike some of the competitor’s calendars. You can use it to become more productive in your daily, weekly, and monthly activities. You can plan your routine in advance for the whole month to avoid procrastination. The notifications help you to not forget the actual task or event. You can manage all of your activities in our application, without other irritating functions. You have to create a profile with your email address and after this you can use all of the features, we don’t want to store your real name, address or other personal data. The minimalist structure of the application helps people to use it easily. It’s a web application, you reach this in the web browser, so it’s platform independent. It does not matter which platform you use (Linux/Win/Android/Apple) and It’ also lightweight.
 
