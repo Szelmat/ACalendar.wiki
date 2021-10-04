@@ -25,6 +25,6 @@
 * GET
 * PUT
 
-# /api/users/{id}/events/{id}/notifications/{id}
+## /api/users/{id}/events/{id}/notifications/{id}
 * PUT
 * DELETE
