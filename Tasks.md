@@ -15,7 +15,7 @@
 * [ ] User Personas
 * [ ] System Diagram
 * [ ] Flowchart
-* [ ] Database Diagram
+* [x] Database Diagram
 * [ ] Architecture Plan
 * [ ] Test Plans
 * Scrum Artifacts:
