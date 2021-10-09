@@ -19,7 +19,7 @@
 * [ ] Architecture Plan
 * [ ] Test Plans
 * Scrum Artifacts:
-    * [ ] Product Backlog
+    * [x] Product Backlog - **GitHub Issues**
     * [ ] Sprint Backlog
-    * [ ] Increment (Sprint Goal)
+    * [x] Increment (Sprint Goal) - **GitHub Milestones**
     * [x] Kanban Board
