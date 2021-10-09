@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Szelmat/ACalendar/c888539ce390ac7870304b52fe8e872a0f65ed7f/docs/work_breakdown_structure.drawio.svg)
