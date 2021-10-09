@@ -21,3 +21,28 @@
 ## End goals:
 * Remember and be notified about the deadlines of all assignments, tests in order to learn and complete them in time
 * Do not be late to appointments, meetings, prepare for them in time
+
+# Businessman
+![Businessman](https://t3.ftcdn.net/jpg/02/94/62/14/360_F_294621430_9dwIpCeY1LqefWCcU23pP9i11BgzOS0N.jpg)
+
+**Age:** +25.
+
+**Education:** business administration / economic studies / secondary school.
+
+**Family status:** mostly single.
+
+**Goals, tasks trying to complete by using our website:**
+* Organize events with the others.
+* Memorize all the events.
+* Help him to not waste money by notify him about meetings that he has (more meetings = more money).
+
+**End goal(s):** earn more money.
+
+**Motivation(s):** earn more money by organizing his meetings and other types of everyday events.
+
+**Opportunities:** easy to organize the events and specify the priorities using colors.
+
+**User environment:** 
+* Cell phone most of the time especially when he has meetings outside the company / the department that he is working in. 
+* Sometimes he uses his PC when he is in his office.
+
