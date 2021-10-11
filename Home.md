@@ -13,7 +13,7 @@ ACalendar is an online calendar application that allows you to save your habits 
 * [Technology Stack](https://github.com/Szelmat/ACalendar/wiki/Technologies)
 
 ## Week 8 tasks
-* [Kanban Board](https://github.com/Szelmat/ACalendar/projects/1)
+* [Kanban Board](https://github.com/Szelmat/ACalendar/projects/1?fullscreen=true)
 * [User Personas](https://github.com/Szelmat/ACalendar/wiki/User-Personas)
 * [API Plan](https://github.com/Szelmat/ACalendar/wiki/API)
 * [Database Plan](https://github.com/Szelmat/ACalendar/wiki/Database-Plan)
