@@ -21,4 +21,4 @@
     * [x] Product Backlog - **GitHub Issues**
     * [x] Sprint Backlog - **GitHub Milestones**
     * [x] Increment (Sprint Goal) - **GitHub Milestones**
-    * [x] Kanban Board
+    * [x] Kanban Board - **GitHub Projects**
