@@ -12,7 +12,7 @@
 
 ## Week 7
 * [ ] UX Design Plan
-* [ ] User Personas
+* [x] User Personas
 * [ ] System Diagram
 * [ ] Flowchart
 * [x] Database Diagram
