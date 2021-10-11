@@ -2,6 +2,8 @@ Welcome to the ACalendar Wiki!
 
 ACalendar is an online calendar application that allows you to save your habits and upcoming events. You can also set reminders to make sure you don't miss any of them.
 
+# Tasks
+
 ### [Task Todo List](https://github.com/Szelmat/ACalendar/wiki/Tasks)
 
 ## Week 4 tasks
