@@ -16,7 +16,7 @@
 * [ ] System Diagram
 * [ ] Flowchart
 * [x] Database Diagram
-* [ ] Architecture Plan
+* [x] Architecture Plan - **API Design**
 * [ ] Test Plans
 * Scrum Artifacts:
     * [x] Product Backlog - **GitHub Issues**
