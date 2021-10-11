@@ -13,13 +13,12 @@
 ## Week 7
 * [ ] UX Design Plan
 * [x] User Personas
-* [ ] System Diagram
 * [ ] Flowchart
 * [x] Database Diagram
 * [x] Architecture Plan - **API Design**
 * [ ] Test Plans
 * Scrum Artifacts:
     * [x] Product Backlog - **GitHub Issues**
-    * [ ] Sprint Backlog
+    * [x] Sprint Backlog - **GitHub Milestones**
     * [x] Increment (Sprint Goal) - **GitHub Milestones**
     * [x] Kanban Board
