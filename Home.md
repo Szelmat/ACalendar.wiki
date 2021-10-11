@@ -1,4 +1,4 @@
-## [Task Todo List](https://github.com/Szelmat/ACalendar/wiki/Tasks)
+### [Task Todo List](https://github.com/Szelmat/ACalendar/wiki/Tasks)
 
 ## Week 4 tasks
 * [Market Research](https://github.com/Szelmat/ACalendar/wiki/Market-Research)
