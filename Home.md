@@ -1,12 +1,16 @@
+Welcome to the ACalendar Wiki!
+
+ACalendar is an online calendar application that allows you to save your habits and upcoming events. You can also set reminders to make sure you don't miss any of them.
+
 ### [Task Todo List](https://github.com/Szelmat/ACalendar/wiki/Tasks)
 
 ## Week 4 tasks
-* [Features](https://github.com/Szelmat/ACalendar/wiki/Features)
 * [Market Research](https://github.com/Szelmat/ACalendar/wiki/Market-Research)
+* [Features](https://github.com/Szelmat/ACalendar/wiki/Features)
 * [Work Breakdown Structure](https://github.com/Szelmat/ACalendar/wiki/Work-Breakdown-Structure)
 * [Technology Stack](https://github.com/Szelmat/ACalendar/wiki/Technologies)
 
 ## Week 8 tasks
 * [User Personas](https://github.com/Szelmat/ACalendar/wiki/User-Personas)
-* [Database Plan](https://github.com/Szelmat/ACalendar/wiki/Database-Plan)
 * [API Plan](https://github.com/Szelmat/ACalendar/wiki/API)
+* [Database Plan](https://github.com/Szelmat/ACalendar/wiki/Database-Plan)
