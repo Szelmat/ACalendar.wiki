@@ -17,3 +17,4 @@ ACalendar is an online calendar application that allows you to save your habits 
 * [User Personas](https://github.com/Szelmat/ACalendar/wiki/User-Personas)
 * [API Plan](https://github.com/Szelmat/ACalendar/wiki/API)
 * [Database Plan](https://github.com/Szelmat/ACalendar/wiki/Database-Plan)
+* [Test Plans](https://github.com/Szelmat/ACalendar/wiki/Test-Plans)
