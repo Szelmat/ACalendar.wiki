@@ -1,5 +1,7 @@
 # Tasks
 
+### [Home](https://github.com/Szelmat/ACalendar/wiki)
+
 ### [Task Todo List](https://github.com/Szelmat/ACalendar/wiki/Tasks)
 
 ## Week 4 tasks
