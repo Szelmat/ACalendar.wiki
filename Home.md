@@ -1,3 +1,5 @@
+![ACalendar Logo](https://github.com/Szelmat/ACalendar/blob/main/frontend/ACalendar_logo.png)
+
 Welcome to the ACalendar Wiki!
 
 ACalendar is an online calendar application that allows you to save your habits and upcoming events. You can also set reminders to make sure you don't miss any of them.
