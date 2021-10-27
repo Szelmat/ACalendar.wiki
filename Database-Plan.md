@@ -8,7 +8,8 @@
 * user_id - FK
 * title - NOT NULL varchar(255)
 * description - varchar(16383)
-* deadline - NOT NULL datetime
+* start_time - NOT NULL datetime
+* end_time - NOT NULL datetime
 * created_at - NOT NULL DEFAULT CURRENT_TIMESTAMP datetime
 * color_id - FK tinyint
 
