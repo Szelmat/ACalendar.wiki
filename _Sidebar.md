@@ -16,3 +16,4 @@
 * [API Plan](https://github.com/Szelmat/ACalendar/wiki/API)
 * [Database Plan](https://github.com/Szelmat/ACalendar/wiki/Database-Plan)
 * [Test Plans](https://github.com/Szelmat/ACalendar/wiki/Test-Plans)
+* [API Test Plan](https://github.com/Szelmat/ACalendar/wiki/API_TEST_PLAN)
