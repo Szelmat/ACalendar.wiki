@@ -1,6 +1,6 @@
 # API Test Plan
 
-/api/login
+## /api/login
 User login endpoint
 * POST
     * valid credentials:
@@ -10,7 +10,7 @@ User login endpoint
         * error message
 
 
- /api/register
+## /api/register
 User register endpoint
 * POST
     * valid credentials:
@@ -19,7 +19,7 @@ User register endpoint
     * invalid:
         * error message
 
- /api/users/{id}
+## /api/users/{id}
 Read or edit the info of user with the id of {id}
 * GET
     * valid parameter:
@@ -35,7 +35,7 @@ Read or edit the info of user with the id of {id}
         * forbidden (403)
         * error message
 
- /api/users/{id}/events
+## /api/users/{id}/events
 Read or add new events to the user's events whose id is {id}
 * GET
     * valid parameter:
@@ -52,7 +52,7 @@ Read or add new events to the user's events whose id is {id}
         * forbidden (403)
         * error message
 
- /api/users/{id}/habits
+## /api/users/{id}/habits
 Read or add new habits to the user's habits whose id is {id}
 * GET
     * valid parameter:
@@ -69,7 +69,7 @@ Read or add new habits to the user's habits whose id is {id}
         * forbidden (403)
         * error message
 
- /api/users/{user_id}/events/{event_id}
+## /api/users/{user_id}/events/{event_id}
 Get or edit a certain user's certain event with the id of {event_id} of {user_id}
 * GET
     * valid parameter:
@@ -86,7 +86,7 @@ Get or edit a certain user's certain event with the id of {event_id} of {user_id
         * forbidden (403)
         * error message
 
- /api/users/{user_id}/habits/{habit_id}
+## /api/users/{user_id}/habits/{habit_id}
 Get or edit a certain user's certain habit with the id of {habit_id} of {user_id}
 * GET
     * valid parameter:
@@ -103,7 +103,7 @@ Get or edit a certain user's certain habit with the id of {habit_id} of {user_id
         * forbidden (403)
         * error message
 
- /api/users/{user_id}/events/{event_id}/notifications/{notification_id}
+## /api/users/{user_id}/events/{event_id}/notifications/{notification_id}
 Get or delete a certain user's certain event's all notifications (email, desktop, etc.)
 * GET
     * valid parameter:
