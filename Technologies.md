@@ -12,7 +12,7 @@
 * FastAPI
 
 ## Packages
-### Install packages for backend
+### Install packages/modules for backend
  * (cd backend)
  * pip install pipenv
  * pipenv shell (in the "backend" folder)
