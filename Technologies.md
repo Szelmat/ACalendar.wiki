@@ -26,6 +26,6 @@
  * pipenv shell
  * uvicorn mani:app --reload (assume that in the terminal we are in the "backend" folder
 
-### Start simple server
+### Start simple-server
  * npm run start (in the project's main directory)
 
