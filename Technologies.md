@@ -24,7 +24,7 @@
 ### Run backend (fastapi) server:
  * (cd backend)
  * pipenv shell
- * uvicorn main:app--reload (assume that in the terminal we are in the "backend" folder
+ * uvicorn main:app --reload (assume that in the terminal we are in the "backend" folder
 
 ### Start simple-server
  * npm run start (in the project's main directory)
